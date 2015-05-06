@@ -59,14 +59,15 @@ Request:
 Response:
 
 ```
-{"result":
-    {
-     "_id":"554a7b942eb755f72d1a7bb4",
-     "clientId":"kjasdhfkjdshfkjhdsk4732948234",
-     "clientSecret":"thesecret324",
-     "redirectUri":"hgfkjdhgkjh21323234",
-     "secret":"kgkjewgrkjewgr54342334234",
-     "userId":"jhfkjsdhfjk213123","__v":0
-   }
+{
+"result":{
+    "_id":"554a8f57d3de51573fa4e967",
+    "username":"name",
+    "password":"uyiuihkj",
+    "firstname":"user",
+    "lastname":"name",
+    "__v":0,
+   "email":"trd@gmail.com"
+  }
 }
 ```
