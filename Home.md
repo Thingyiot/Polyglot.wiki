@@ -22,10 +22,8 @@ Polyglot Is Part Of the Origami Project
 * logging and log aggregation 
 
 ### v0.0.0
-Support for 
-
-1) Document: MongoDB
-
-2) Relational: MySql
+Support for    
+1) Document: MongoDB     
+2) Relational: MySql      
 
 
