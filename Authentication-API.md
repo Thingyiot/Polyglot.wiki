@@ -42,4 +42,36 @@ Response:
 
 
 
-* Get a client 
+* **get a client** 
+
+url: http://localhost:9000/document/mongo/client/findOne
+
+action : Post
+
+Request:
+
+```
+ {
+    "query":"findOne",
+     "params":{
+        "_id":"554a7b942eb755f72d1a7bb4"
+      }
+}
+
+```
+
+Response:
+
+```
+{"result":
+    {
+     "_id":"554a7b942eb755f72d1a7bb4",
+     "clientId":"kjasdhfkjdshfkjhdsk4732948234",
+     "clientSecret":"thesecret324",
+     "redirectUri":"hgfkjdhgkjh21323234",
+     "secret":"kgkjewgrkjewgr54342334234",
+     "userId":"jhfkjsdhfjk213123","__v":0
+   }
+}
+```
+
