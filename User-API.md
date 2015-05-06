@@ -2,40 +2,37 @@
 
 * **Register a client** 
 
-url: http://localhost:9000/document/mongo/client/create
+url: http://localhost:9000/document/mongo/user/create
 
 action : Post
 
 Request:
 
 ```
-
-  { 
-    "query":"create",
-    "record":{
-           "clientId" : "kjasdhfkjdshfkjhdsk4732948234",
-           "clientSecret" : "the secret324",
-           "redirectUri" : "hgfkjdhgkjh21323234",
-           "secret" : "kgkjewgrkjewgr54342334234",
-           "userId" : "jhfkjsdhfjk213123"
-        }
+  {"query":"create",
+    "record": {
+      "username":"name",
+      "password":"uyiuihkj",
+      "firstname":"user",
+      "lastname":"name",
+      "email":"trd@gmail.com"
+      }
 }
-
 ```
 
 Response:
 
 ```
 {
-  inserted: {
-    record: {
-      clientId: "kjasdhfkjdshfkjhdsk4732948234"
-      clientSecret: "the secret324"
-      redirectUri: "hgfkjdhgkjh21323234"
-      secret: "kgkjewgrkjewgr54342334234"
-      userId: "jhfkjsdhfjk213123"
+"inserted":{
+   "record":{      
+     "username":"name",
+     "password":"uyiuihkj",
+     "firstname":"user",
+     "lastname":"name",
+     "email":"trd@gmail.com"
      }
-    }
+   }
 }
 ```
 
