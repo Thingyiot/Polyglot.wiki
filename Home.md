@@ -5,6 +5,9 @@ Polyglot Is Part Of the Origami Project
 ### Goals of The Project 
 
 * To create a Nodejs Server Primer that provides  Polyglot Persistence  for IOT Applications 
+
+### Features
+
 * Allow management of all databases from one restful service 
 * build,scale and deploy cross platform with docker 
 * Highly Secure with OAuth2 based Authorization 
