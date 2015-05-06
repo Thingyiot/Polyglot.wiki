@@ -1,13 +1,13 @@
 #Authentication API
 
 ## Client Tracking 
-* Create a client 
+* Register a client 
 
 url: http://localhost:9000/document/mongo/client/create
 
 action : Post
 
-request:
+Request:
 
 ```
 
