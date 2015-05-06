@@ -1,6 +1,6 @@
 # Device API
 
-## Registering A Device
+### Registering A Device
 * Adding Device Data 
 * Adding Device Metadata
 
