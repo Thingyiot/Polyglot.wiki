@@ -4,7 +4,9 @@
 * Create a client 
 
 url: http://localhost:9000/document/mongo/client/create
+
 action : Post
+
 request:
 
 ```
