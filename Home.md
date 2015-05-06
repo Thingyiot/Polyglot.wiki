@@ -12,5 +12,6 @@ Polyglot Is Part Of the Origami Project
 * build,scale and deploy cross platform with docker 
 * Highly Secure with OAuth2 based Authorization 
 * Session maintenance
+* Error Handling 
 * logging and log aggregation 
 
