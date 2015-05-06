@@ -1,6 +1,6 @@
 ##User API
 
-* **Register a client** 
+* **create a user** 
 
 url: http://localhost:9000/document/mongo/user/create
 
@@ -40,7 +40,7 @@ Response:
 
 * **get a client** 
 
-url: http://localhost:9000/document/mongo/client/findOne
+url: http://localhost:9000/document/mongo/user/findOne
 
 action : Post
 
@@ -50,7 +50,7 @@ Request:
  {
     "query":"findOne",
      "params":{
-        "_id":"554a7b942eb755f72d1a7bb4"
+        "_id":"554a8f57d3de51573fa4e967"
       }
 }
 
