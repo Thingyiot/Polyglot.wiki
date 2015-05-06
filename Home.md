@@ -5,6 +5,12 @@ Polyglot Is Part Of the Origami Project
 ### Goals of The Project 
 
 * To create a Nodejs Server Primer that provides  Polyglot Persistence  for IOT Applications 
+* Support for 
+   * Document Database
+   * Relational Database
+   * Columnar Database 
+   * Graph Database 
+   * Key Value Database 
 
 ### Features
 
