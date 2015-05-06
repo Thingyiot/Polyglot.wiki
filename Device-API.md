@@ -2,6 +2,7 @@
 
 ## Registering A Device
 Adding Device Data 
+
 Adding Device Metadata
 
 ## Deleting A Device
