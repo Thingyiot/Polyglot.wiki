@@ -1,9 +1,8 @@
 # Device API
 
 ## Registering A Device
-Adding Device Data 
-
-Adding Device Metadata
+* Adding Device Data 
+* Adding Device Metadata
 
 ## Deleting A Device
 ### Deleting Device
