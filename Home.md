@@ -32,3 +32,5 @@ Polyglot Is Part Of the Origami Project
 * Redis session maintainance
 
 ### Contributing
+
+### Architecture Notes
