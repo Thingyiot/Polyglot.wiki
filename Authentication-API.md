@@ -5,6 +5,8 @@
 *  Register client 
 *  Make Requests with token and clientId 
 
+# API Documentation 
+
 ## Get Session Tokens
 
 Url: http://localhost:9000/api/auth/token?username=name&password=uyiuihkj
