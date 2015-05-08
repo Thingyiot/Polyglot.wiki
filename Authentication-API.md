@@ -2,8 +2,10 @@
 
 ## Get Session Tokens
 
-url: http://localhost:9000/api/auth/token?username=name&password=uyiuihkj
-action : Get
+Url: http://localhost:9000/api/auth/token?username=name&password=uyiuihkj
+
+Action : Get
+
 Response : 
 
 ```
