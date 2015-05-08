@@ -31,4 +31,4 @@ Polyglot Is Part Of the Origami Project
 * OAuth2 Security 
 * Redis session maintainance
 
-### API Documentation 
+### Contributing
