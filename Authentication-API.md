@@ -1,7 +1,7 @@
 #Authentication API
 
 ### Steps
-*  Get a new session token
+*  Get User token
 *  Register client 
 *  Make Requests with token and clientId 
 
