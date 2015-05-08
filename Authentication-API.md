@@ -1,7 +1,10 @@
 #Authentication API
 
 ### Steps
-1) Get a new session token
+*  Get a new session token
+*  Register client 
+*  Make Requests with token and clientId 
+
 ## Get Session Tokens
 
 Url: http://localhost:9000/api/auth/token?username=name&password=uyiuihkj
