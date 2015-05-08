@@ -1,5 +1,17 @@
 #Authentication API
 
+## Get Session Tokens
+
+url: http://localhost:9000/api/auth/token?username=name&password=uyiuihkj
+action : Get
+Response : 
+
+```
+{
+token: "FwpiNIEfGuwMe9iQV4wVfDMyJJdkiMltvqh7R6wJgzGhftHpbrt703aP9l5kQBCLIia2DEzFiKvt5k03SJbeofjTMRmtmP6Q8PlmVA4UqkprDrsVBAaXNuijQerczxlx6vov8dPKS8uavi3a148OUnYMqQ0OOB0UuxomUpf3kWbnGnDIlQsBPxNpKYslJpWPtrsQDtO9m6Jb3VGaWZetUuqhzyBlWyG8PD3KOFYoyQyCDEq7dbo2PkcLvBQzGWSP"
+}
+```
+
 ## Client Tracking 
 * **Register a client** 
 
