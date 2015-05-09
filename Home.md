@@ -19,7 +19,8 @@ Polyglot Is Part Of the Origami Project
 * Highly Secure
 * Session maintenance
 * Error Handling 
-* logging and log aggregation 
+* logging 
+* log aggregation 
 
 ### v0.0.0
 
