@@ -17,6 +17,9 @@ Polyglot Is Part Of the Origami Project
 * Allow management of all databases from one restful service 
 * build,scale and deploy cross platform with docker 
 * Highly Secure with OAuth2 based Authorization 
+
+Gives developers a complete, secure user infrastructure in 15 minutes. From registration to single sign-on to token authentication, all your user features are already built
+
 * Session maintenance
 * Error Handling 
 * logging and log aggregation 
