@@ -30,7 +30,7 @@ Gives developers a complete, secure user infrastructure in . From registration t
     Support for    
       1) Document: MongoDB     
       2) Relational: MySql      
-* OAuth2 Security 
+* Security 
 * Redis session maintainance
 
 ### Contributing
