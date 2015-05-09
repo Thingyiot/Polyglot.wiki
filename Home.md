@@ -30,6 +30,8 @@ Polyglot Is Part Of the Origami Project
       2) Relational: MySql      
 * Security 
 * Redis session maintainance
+* Error Handling
+* logging
 
 ### Contributing
 
