@@ -7,7 +7,7 @@
 
 # API Documentation 
 
-## Get Session Tokens
+## Get User Tokens
 
 Url: http://localhost:9000/api/auth/token?username=name&password=uyiuihkj
 
