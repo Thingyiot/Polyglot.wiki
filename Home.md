@@ -31,7 +31,7 @@ Polyglot Is Part Of the Origami Project
 * Secure login to device and applications
 * Redis session maintainance
 * Error Handling
-* logging
+* Logging
 
 ### Contributing
 
