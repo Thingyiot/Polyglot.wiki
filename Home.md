@@ -1,6 +1,6 @@
 ##Polyglot
 
-Polyglot Is Part Of the Origami Project 
+Polyglot Is Part Of the Origamy Project 
 
 ### Goals of The Project 
 
