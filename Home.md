@@ -28,7 +28,7 @@ Polyglot Is Part Of the Origami Project
     Support for    
       1) Document: MongoDB     
       2) Relational: MySql      
-* Security Login Token Generator 
+* Secure login to device and applications
 * Redis session maintainance
 * Error Handling
 * logging
