@@ -4,7 +4,7 @@ Polyglot Is Part Of the Origamy Project
 
 ### Goals of The Project 
 
-* To create a Nodejs Server Primer that provides  Polyglot Persistence  for IOT Applications on the Edge or in the Fog
+* To create a Nodejs Server Primer for building and deploying IOT Applications on the Edge or in the Fog
 
 * Support for 
    * Document Database
