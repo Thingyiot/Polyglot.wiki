@@ -16,12 +16,12 @@ Polyglot Is Part Of the Origamy Project
 * Secure Sensor data collection 
 * Rules engine for event triggers
 * Time division multiplexed polling to handle multiple devices in real time 
-* build,scale and deploy cross platform with docker 
+* Build,scale and deploy cross platform with docker 
 * Highly Secure
 * Session maintenance
 * Error Handling 
-* logging 
-* log aggregation 
+* Logging 
+* Log aggregation 
 
 ### v0.0.0
 
