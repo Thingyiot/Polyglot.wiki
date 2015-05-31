@@ -13,7 +13,9 @@ Polyglot Is Part Of the Origamy Project
 
 ### Features
 
-* Allow management of all databases from one restful service 
+* Secure Sensor data collection 
+* Rules engine for event triggers
+* Time division multiplexed polling to handle multiple devices in real time 
 * build,scale and deploy cross platform with docker 
 * Highly Secure
 * Session maintenance
