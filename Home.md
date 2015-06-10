@@ -27,6 +27,7 @@ Polyglot Is Part Of the Origamy Project
 
 * Database 
     Support for 
+
           Key-Value: Redis    
       1) Document: MongoDB     
       2) Relational: MySql      
